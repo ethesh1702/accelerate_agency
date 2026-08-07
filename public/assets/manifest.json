@@ -1,0 +1,32 @@
+{
+  "source": {
+    "fileKey": "X6jAblpw1e2FB7vX5sf7en",
+    "frameNodeId": "30:143"
+  },
+  "assets": {
+    "logoDark": { "path": "/assets/logo-dark.png", "format": "png", "width": 4096, "height": 2304, "figmaAssetId": "0b3f4497-18fc-4352-8354-01f85f1e3db2" },
+    "logoWhite": { "path": "/assets/logo-white.png", "format": "png", "width": 1134, "height": 384, "figmaAssetId": "1324bb50-26a8-475a-8a18-4e8af948e302" },
+    "serviceBrandIdentity": { "path": "/assets/service-brand-identity.png", "format": "png", "width": 256, "height": 256, "figmaAssetId": "f664a133-3b39-4fc7-a3d7-61fd2ff3337e" },
+    "serviceWebsiteDesign": { "path": "/assets/service-website-design.png", "format": "png", "width": 256, "height": 256, "figmaAssetId": "e88fe614-a393-4058-82bc-3a5e20c5f217" },
+    "serviceSocialMedia": { "path": "/assets/service-social-media.png", "format": "png", "width": 256, "height": 256, "figmaAssetId": "37858668-afe7-4ee5-bda9-aa1dda3c0fc0" },
+    "servicePrintSupport": { "path": "/assets/service-print-support.png", "format": "png", "width": 256, "height": 256, "figmaAssetId": "dae66479-3431-4faa-86a7-f1d7ef3adefd" },
+    "contactInvoice": { "path": "/assets/contact-invoice.png", "format": "png", "width": 256, "height": 256, "figmaAssetId": "d89cbece-7a57-4c45-8b6d-9c4a241f7d1a" },
+    "illustrationServices": { "path": "/assets/illustration-services.svg", "format": "svg", "width": 663, "height": 981, "figmaAssetId": "5b8f574c-be10-45e9-9d02-1b646a104075" },
+    "illustrationAbout": { "path": "/assets/illustration-about.svg", "format": "svg", "width": 370, "height": 860, "figmaAssetId": "58cade60-2b10-47cb-b620-7ca69b346025" },
+    "illustrationContact": { "path": "/assets/illustration-contact.svg", "format": "svg", "width": 737, "height": 970, "figmaAssetId": "d5e99bc0-3c0f-4cc5-8c3c-ef830440e416" },
+    "decorPolygon6": { "path": "/assets/decor-polygon-6.svg", "format": "svg", "width": 2868.2, "height": 1005.32, "figmaAssetId": "1dfd8cca-614c-44c4-84f7-ee44aa36ebdd" },
+    "decorEllipse8": { "path": "/assets/decor-ellipse-8.svg", "format": "svg", "width": 666, "height": 67, "figmaAssetId": "ab0bdbcc-1f26-479d-8ff5-d44d41fffdff" },
+    "decorPolygon5": { "path": "/assets/decor-polygon-5.svg", "format": "svg", "width": 2214.24, "height": 1379.23, "figmaAssetId": "5b153741-42c4-4598-aac7-b2589333c921" },
+    "decorPolygon4": { "path": "/assets/decor-polygon-4.svg", "format": "svg", "width": 2125.89, "height": 1303.85, "figmaAssetId": "c0d809ba-dd61-4cd2-b489-e5686d0550c4" },
+    "decorEllipse3": { "path": "/assets/decor-ellipse-3.svg", "format": "svg", "width": 401, "height": 41, "figmaAssetId": "a6929454-e575-4150-986c-f61743100766" },
+    "decorEllipse4": { "path": "/assets/decor-ellipse-4.svg", "format": "svg", "width": 464, "height": 47, "figmaAssetId": "9495d6f4-a72e-4585-98c9-03143515dd37" },
+    "decorPolygon2": { "path": "/assets/decor-polygon-2.svg", "format": "svg", "width": 260.674, "height": 339.75, "figmaAssetId": "0529e0fe-a163-4192-ad90-5b37cd60e97f" },
+    "decorLine1": { "path": "/assets/decor-line-1.svg", "format": "svg", "width": 39, "height": 1, "figmaAssetId": "0c5f6cd0-1310-46e5-9def-e3aa8dc8628b" },
+    "decorAccent1": { "path": "/assets/decor-accent-1.svg", "format": "svg", "width": 15.7724, "height": 15.3833, "figmaAssetId": "22f54f05-cef0-4cf8-9295-b83d4a2e98b5" },
+    "decorAccent2": { "path": "/assets/decor-accent-2.svg", "format": "svg", "width": 34.9951, "height": 17.2101, "figmaAssetId": "3c739fcf-bd34-4d7b-ba51-23f35f55760f" },
+    "decorAccent3": { "path": "/assets/decor-accent-3.svg", "format": "svg", "width": 11.8849, "height": 15.6313, "figmaAssetId": "a8cfcf4b-2169-4286-a821-18998dc83e78" },
+    "decorAccent4": { "path": "/assets/decor-accent-4.svg", "format": "svg", "width": 28.8707, "height": 22.7218, "figmaAssetId": "fa0e7cc2-9a48-4970-b636-16c0edba2f0c" },
+    "decorAccent5": { "path": "/assets/decor-accent-5.svg", "format": "svg", "width": 209, "height": 3, "figmaAssetId": "d06507cc-c621-4062-b0b0-c2b60a628df2" },
+    "decorAccent6": { "path": "/assets/decor-accent-6.svg", "format": "svg", "width": 473.5, "height": 278, "figmaAssetId": "de795f7f-2651-4f06-8e23-92c9e2a46665" }
+  }
+}
